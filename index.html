@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexaBattle — All Links</title>
+<meta name="description" content="NexaBattle — Free Fire tournaments. Daily Per Kill + Survival matches. First match FREE on 3 January. Download the app, join the WhatsApp group and follow us.">
+<meta property="og:title" content="NexaBattle — All Links">
+<meta property="og:description" content="Free Fire tournaments — daily Per Kill + Survival matches. First match FREE on 3 January.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foodievlog422-ui.github.io/nexabattle-links/">
+<meta property="og:image" content="https://nexabattle.onrender.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --crimson:#A31621;
+    --crimson-deep:#7C0E18;
+    --sun:#FFC61A;
+    --cream:#FAF1DC;
+    --paper:#FFFDF6;
+    --ink:#2B1410;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{width:100%;overflow-x:hidden}
+  body{
+    font-family:'Archivo',system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .col{
+    width:100%;
+    max-width:430px;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+  }
+  /* ---------- Header ---------- */
+  header{
+    background:linear-gradient(160deg,var(--crimson) 0%,var(--crimson-deep) 100%);
+    color:var(--paper);
+    text-align:center;
+    padding:44px 24px 34px;
+    position:relative;
+    overflow:hidden;
+  }
+  header::after{
+    content:"";
+    position:absolute;
+    left:0;right:0;bottom:-1px;height:14px;
+    background:var(--sun);
+    clip-path:polygon(0 100%,100% 100%,100% 40%,0 100%);
+    opacity:.95;
+  }
+  .badge{
+    display:inline-block;
+    font-family:'Archivo',sans-serif;
+    font-weight:800;
+    font-size:11px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--ink);
+    background:var(--sun);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:18px;
+  }
+  h1.wordmark{
+    font-family:'Anton',sans-serif;
+    font-size:52px;
+    line-height:1;
+    letter-spacing:.01em;
+    text-transform:uppercase;
+  }
+  h1.wordmark .w1{color:var(--paper)}
+  h1.wordmark .w2{color:var(--sun)}
+  .tagline{
+    margin-top:14px;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.55;
+    color:#FFE9C9;
+  }
+  .tagline strong{color:#fff}
+  /* ---------- Links ---------- */
+  main{
+    flex:1;
+    padding:30px 20px 10px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  a.btn{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    text-decoration:none;
+    border-radius:16px;
+    padding:17px 20px;
+    border:2px solid var(--ink);
+    box-shadow:0 4px 0 var(--ink);
+    transition:transform .12s ease, box-shadow .12s ease;
+    background:var(--paper);
+    color:var(--ink);
+  }
+  a.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+  a.btn .ic{
+    flex:0 0 auto;
+    width:42px;height:42px;
+    border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  a.btn .ic svg{width:24px;height:24px;display:block}
+  a.btn .txt{flex:1;min-width:0}
+  a.btn .lbl{
+    font-family:'Anton',sans-serif;
+    font-size:19px;
+    letter-spacing:.02em;
+    text-transform:uppercase;
+    line-height:1.15;
+  }
+  a.btn .sub{font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px}
+  a.btn .arr{font-size:20px;font-weight:800;flex:0 0 auto}
+  /* primary — sun */
+  a.btn-sun{background:var(--sun);color:var(--ink)}
+  a.btn-sun .ic{background:var(--ink)}
+  a.btn-sun .ic svg{fill:var(--sun)}
+  /* whatsapp — crimson */
+  a.btn-crimson{background:var(--crimson);color:var(--paper);border-color:var(--crimson-deep);box-shadow:0 4px 0 var(--crimson-deep)}
+  a.btn-crimson:active{box-shadow:0 1px 0 var(--crimson-deep)}
+  a.btn-crimson .ic{background:rgba(255,255,255,.16)}
+  a.btn-crimson .ic svg{fill:#fff}
+  a.btn-crimson .sub{opacity:.85}
+  /* web — paper */
+  a.btn-paper .ic{background:var(--cream)}
+  a.btn-paper .ic svg{fill:var(--crimson)}
+  /* instagram — dark */
+  a.btn-dark{background:var(--ink);color:var(--paper)}
+  a.btn-dark .ic{background:rgba(255,255,255,.12)}
+  a.btn-dark .ic svg{fill:var(--sun)}
+  a.btn-dark .sub{opacity:.8}
+  /* ---------- Footer ---------- */
+  footer{
+    text-align:center;
+    padding:26px 20px 30px;
+  }
+  footer .fmark{
+    font-family:'Anton',sans-serif;
+    font-size:20px;
+    text-transform:uppercase;
+    color:var(--crimson);
+    letter-spacing:.02em;
+  }
+  footer .fmark b{color:var(--ink);font-weight:400}
+  footer p{font-size:12px;font-weight:600;color:#8a7663;margin-top:6px}
+</style>
+</head>
+<body>
+  <div class="col">
+    <header>
+      <span class="badge">Free Fire Tournaments</span>
+      <h1 class="wordmark"><span class="w1">Nexa</span><span class="w2">Battle</span></h1>
+      <p class="tagline">Roz <strong>Per Kill + Survival</strong> matches.<br>Pehla match <strong>3 January ko bilkul FREE</strong> hai.</p>
+    </header>
+
+    <main>
+      <!-- WhatsApp Channel button will be inserted here when the channel link is available -->
+
+      <a class="btn btn-sun" href="https://nexabattle.onrender.com/download">
+        <span class="ic"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v10.6l3.6-3.6 1.4 1.4-6 6-6-6L6.4 10 10 13.6V3h2zM5 19h14v2H5v-2z"/></svg></span>
+        <span class="txt">
+          <span class="lbl">Download the App</span>
+          <span class="sub" style="display:block">NexaBattle Android app — free</span>
+        </span>
+        <span class="arr">&rarr;</span>
+      </a>
+
+      <a class="btn btn-crimson" href="https://chat.whatsapp.com/KY21VfibLNTIjMqbgifhZd">
+        <span class="ic"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></span>
+        <span class="txt">
+          <span class="lbl">Join WhatsApp Group</span>
+          <span class="sub" style="display:block">Match updates aur room IDs yahin milte hain</span>
+        </span>
+        <span class="arr">&rarr;</span>
+      </a>
+
+      <a class="btn btn-paper" href="https://nexabattle.onrender.com">
+        <span class="ic"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7 6h-2.7A15.6 15.6 0 0 0 14.5 4.3 8 8 0 0 1 19 8zM12 4.1A14 14 0 0 1 14.2 8H9.8A14 14 0 0 1 12 4.1zM4.3 14A8 8 0 0 1 4 12c0-.7.1-1.3.3-2h3.3a17 17 0 0 0 0 4H4.3zm.7 2h2.7c.4 1.5 1 2.7 1.8 3.7A8 8 0 0 1 5 16zm2.6-8H4.3A8 8 0 0 1 9.5 4.3C8.7 5.3 8 6.5 7.6 8zM12 19.9A14 14 0 0 1 9.8 16h4.4A14 14 0 0 1 12 19.9zM13.4 14H10.6a15 15 0 0 1 0-4h2.8a15 15 0 0 1 0 4zm1.1 5.7c.8-1 1.4-2.2 1.8-3.7H19a8 8 0 0 1-4.5 3.7zm1.9-5.7a17 17 0 0 0 0-4h3.3a8 8 0 0 1 0 4h-3.3z"/></svg></span>
+        <span class="txt">
+          <span class="lbl">Play on Web</span>
+          <span class="sub" style="display:block">Bina app ke, browser me khelo</span>
+        </span>
+        <span class="arr">&rarr;</span>
+      </a>
+
+      <a class="btn btn-dark" href="https://www.instagram.com/its.annant">
+        <span class="ic"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></span>
+        <span class="txt">
+          <span class="lbl">Follow on Instagram</span>
+          <span class="sub" style="display:block">@its.annant — roz reels aur updates</span>
+        </span>
+        <span class="arr">&rarr;</span>
+      </a>
+    </main>
+
+    <footer>
+      <div class="fmark">Nexa<b>Battle</b></div>
+      <p>&copy; NexaBattle. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
